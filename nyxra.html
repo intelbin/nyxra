@@ -466,10 +466,10 @@
                     </p>
 
                     <div class="platform-tabs" id="platformTabs">
-                        <button class="tab-btn active" data-file="NYXRA.exe" data-label="Windows • Бесплатно">Windows</button>
-                        <button class="tab-btn" data-file="NYXRA.apk" data-label="Android • Бесплатно">Android</button>
-                        <button class="tab-btn" data-file="NYXRA.dmg" data-label="macOS • Бесплатно">macOS</button>
-                        <button class="tab-btn" data-file="NYXRA.conf" data-label="Конфиг • Бесплатно">Config</button>
+                        <button class="tab-btn active" data-file="NYXRA.rar" data-label="Windows • Бесплатно">Windows</button>
+                        <button class="tab-btn" data-file="NYXRA.rar" data-label="Android • Бесплатно">Android</button>
+                        <button class="tab-btn" data-file="NYXRA.rar" data-label="macOS • Бесплатно">macOS</button>
+                        <button class="tab-btn" data-file="NYXRA.rar" data-label="Архив • Бесплатно">Archive</button>
                     </div>
 
                     <div class="cta-group">
@@ -617,8 +617,8 @@
                     </div>
                     <div class="card">
                         <span class="card-num">STEP 02</span>
-                        <h3>Откройте файл</h3>
-                        <p>Запустите установщик или примените готовый файл конфигурации на своем устройстве.</p>
+                        <h3>Распакуйте архив</h3>
+                        <p>Откройте скачанный архив и запустите установщик или файл настройки.</p>
                     </div>
                     <div class="card">
                         <span class="card-num">STEP 03</span>
@@ -645,7 +645,7 @@
         const downloadBtn = document.getElementById('downloadBtn');
         const toast = document.getElementById('toast');
 
-        let currentFile = 'NYXRA.exe';
+        let currentFile = 'NYXRA.rar';
         let currentLabel = 'Windows • Бесплатно • Без подписки';
 
         tabs.forEach(tab => {
@@ -668,8 +668,7 @@
         }
 
         downloadBtn.addEventListener('click', () => {
-            // Закинь файлы NYXRA.exe, NYXRA.apk, NYXRA.dmg, NYXRA.conf в корень репозитория
-            // рядом с index.html — при клике пойдет скачивание нужного файла.
+            // Файл NYXRA.rar должен лежать в корне репозитория рядом с index.html
             const link = document.createElement('a');
             link.href = currentFile;
             link.download = currentFile;
